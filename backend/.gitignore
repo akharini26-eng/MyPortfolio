@@ -31,3 +31,5 @@ build/
 
 ### VS Code ###
 .vscode/
+# Project demo videos
+frontend/public/*-videos/
