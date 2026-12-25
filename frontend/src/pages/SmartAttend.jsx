@@ -22,16 +22,22 @@ function SmartAttend() {
         <img src="/smartattend-images/attendance-records.png" alt="Attendance Records" />
       </div>
 
-      <h2>Project Demo</h2>
-
+            
       <div className="project-video">
-            <video controls>
-                <source
-                src="/smartattend-videos/smartattend-demo.mp4"
-                type="video/mp4"
-                />
-            </video>
+        <h2>Project Demo</h2>
+
+        <iframe
+          width="100%"
+          height="450"
+          src="https://www.youtube.com/embed/fCJK3qQZt3Y"
+          title="SmartAttend Project Demo"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
       </div>
+
 
       <h2>Technologies Used</h2>
       <p>Python | OpenCV | Flask | SQLite | HTML | CSS</p>
