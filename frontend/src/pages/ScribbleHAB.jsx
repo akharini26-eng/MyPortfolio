@@ -25,16 +25,19 @@ function ScribbleHAB() {
         <img src="/scribblehab-images/contact.png" alt="Contact and Reviews" />
       </div>
 
-      <h2>Project Demo</h2>
-
+      
       <div className="project-video">
-        <video controls preload="metadata">
-          <source
-            src="/scribblehab-videos/scribblehab-demo.mp4"
-            type="video/mp4"
-          />
-          Your browser does not support video playback.
-        </video>
+        <h2>Project Demo</h2>
+
+        <iframe
+          width="100%"
+          height="450"
+          src="https://www.youtube.com/embed/rfZHVOqe4rs"
+          title="Scribble HAB Project Demo"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+        ></iframe>
       </div>
 
       <h2>Technologies Used</h2>
