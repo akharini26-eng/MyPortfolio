@@ -25,17 +25,21 @@ function AIResumeAnalyzer() {
         <img src="/airesume-images/comparison.png" alt="Resume Comparison" />
       </div>
 
-      <h2>Project Demo</h2>
-
+      
       <div className="project-video">
-        <video controls preload="metadata">
-          <source
-            src="/airesume-videos/airesume-demo.mp4"
-            type="video/mp4"
-          />
-          Your browser does not support video playback.
-        </video>
+        <h2>Project Demo</h2>
+
+        <iframe
+          width="100%"
+          height="450"
+          src="https://www.youtube.com/embed/yyeORRkPp3I"
+          title="AI Resume Analyzer Project Demo"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+        ></iframe>
       </div>
+
 
       <h2>Technologies Used</h2>
       <p>Java | Spring Boot | MySQL | Thymeleaf | HTML | CSS | JavaScript</p>
