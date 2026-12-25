@@ -27,17 +27,21 @@ function TaskFlow() {
         <img src="/taskflow-images/completed.png" alt="Completed Tasks" />
       </div>
 
-      <h2>Project Demo</h2>
-
+      
       <div className="project-video">
-        <video controls preload="metadata">
-          <source
-            src="/taskflow-videos/taskflow-demo.mp4"
-            type="video/mp4"
-          />
-          Your browser does not support video playback.
-        </video>
+        <h2>Project Demo</h2>
+
+        <iframe
+          width="100%"
+          height="450"
+          src="https://www.youtube.com/embed/iOTOcubuiT0"
+          title="TaskFlow Project Demo"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+        ></iframe>
       </div>
+
 
       <h2>Technologies Used</h2>
 
