@@ -16,7 +16,8 @@ public class CorsConfig {
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/api/**")
                         .allowedOrigins(
-                            "https://myportfolio-4j0d76zle-harini-54eb.vercel.app"
+                            "https://myportfolio-4j0d76zle-harini-54eb.vercel.app",
+                            "https://myportfolio-eivxqzu6c-harini-54eb.vercel.app"
                         )
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*");
